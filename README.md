@@ -12,6 +12,7 @@
 CDN을 이용해 아래와 같이 토스페이스를 이용할 수 있습니다. 토스페이스가 사용하는 `font-family`는 `Tossface`입니다.
 
 <!-- markdownlint-disable-next-line MD036 -->
+
 **CSS**
 
 ```css
@@ -19,15 +20,21 @@ CDN을 이용해 아래와 같이 토스페이스를 이용할 수 있습니다.
 ```
 
 <!-- markdownlint-disable-next-line MD036 -->
+
 **HTML**
 
 ```html
 <link rel="preconnect" href="https://cdn.jsdelivr.net" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-<link href="https://cdn.jsdelivr.net/gh/toss/tossface/dist/tossface.css" rel="stylesheet" type="text/css" />
+<link
+  href="https://cdn.jsdelivr.net/gh/toss/tossface/dist/tossface.css"
+  rel="stylesheet"
+  type="text/css"
+/>
 ```
 
 <!-- markdownlint-disable-next-line MD036 -->
+
 **사용하기**
 
 아래와 같이 `tossface` class 속성을 가진 HTML 요소에 토스페이스 폰트를 사용할 수 있습니다.
@@ -37,3 +44,51 @@ CDN을 이용해 아래와 같이 토스페이스를 이용할 수 있습니다.
   font-family: Tossface;
 }
 ```
+
+## Tailwind CSS로 사용하기
+
+Tailwind에서도 아래와 같이 토스페이스를 이용할 수 있습니다. 토스페이스가 사용하는 `font-family`는 `Tossface`입니다.
+
+1. **index.html**
+
+```html
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link
+  href="https://cdn.jsdelivr.net/gh/toss/tossface/dist/tossface.css"
+  rel="stylesheet"
+  type="text/css"
+/>
+```
+
+2. **index.css**
+
+```css
+@import 'tailwindcss';
+
+/* 토스페이스 폰트 클래스 정의 */
+.font-tossface {
+  font-family: 'Tossface';
+}
+```
+
+3. **App.tsx**
+
+```typescript
+function App() {
+  return (
+    <>
+      <h2>이모지</h2>
+      <div className="font-tossface text-6xl text-center space-x-4">
+        😀 😍 🚀 💰 🎉
+      </div>
+    </>
+  );
+}
+
+export default App;
+```
+
+### 예시 이미지
+
+![alt text](image.png)
