@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+/* 토스페이스 폰트 클래스 */
+.font-tossface {
+  font-family: 'Tossface';
+}
