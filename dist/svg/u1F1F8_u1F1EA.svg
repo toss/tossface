@@ -1,1 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?><svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect x="2" y="8" width="36" height="24" rx="4" ry="4" fill="#175b98"/><polygon points="16.205 17.6 16.205 8 11.376 8 11.376 17.6 2 17.6 2 22.4 11.376 22.4 11.376 32 16.205 32 16.205 22.4 38 22.4 38 17.6 16.205 17.6" fill="#f9cf00"/></svg>
+<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#175b98" height="24" rx="4" width="36" x="2" y="8"/><path d="m16.205 17.6v-9.6h-4.829v9.6h-9.376v4.8h9.376v9.6h4.829v-9.6h21.795v-4.8z" fill="#f9cf00"/></svg>

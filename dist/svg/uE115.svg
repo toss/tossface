@@ -1,9 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <g>
-    <rect x="3.389" y="4.413" width="31.849" height="31.849" rx="7.721" ry="7.721" fill="#9cc7f9"/>
-    <circle cx="30.011" cy="9.117" r="7.378" fill="#cf3d40"/>
-    <path d="m28,7.925v-1.126l1.855-1.216h.901v6.728h-1.162v-5.413l-1.594,1.027Z" fill="#fff"/>
-  </g>
-  <rect width="40" height="40" fill="none"/>
-</svg>
+<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#9cc7f9" height="31.849" rx="7.721" width="31.849" x="3.389" y="4.413"/><circle cx="30.011" cy="9.117" fill="#cf3d40" r="7.378"/><path d="m28 7.925v-1.126l1.855-1.216h.901v6.728h-1.162v-5.413z" fill="#fff"/><path d="m0 0h40v40h-40z" fill="none"/></svg>
